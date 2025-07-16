@@ -1,0 +1,36 @@
+# Byte-compiled Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS Finder files
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs, database files, and lockfiles
+*.log
+*.sqlite3
+Pipfile.lock
+poetry.lock
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Uvicorn / Gunicorn PID files
+*.pid
+
+# Model weights (ignore all .pt)
+*.pt
+
+# But keep pickle files
+!*.pkl
