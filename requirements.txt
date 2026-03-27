@@ -3,3 +3,8 @@ uvicorn[standard]
 python-multipart
 ultralytics
 Pillow
+pandas
+supabase
+python-dotenv
+email-validator
+psycopg2-binary
